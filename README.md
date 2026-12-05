@@ -1,4 +1,4 @@
-# FRIDA — Milk Society Management System
+# FRIDA — Dairy Society Management System
 
 FRIDA is a web-based application developed to manage the daily activities of a milk society. It provides separate modules for **Admin, Manager, User, and Guest**, supporting member management, milk collection records, product stock, notifications, and communication.
 
